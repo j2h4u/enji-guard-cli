@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.4.6](https://github.com/j2h4u/enji-guard-cli/compare/v3.4.5...v3.4.6) (2026-12-15)
+
+
+### Build
+
+* **deps:** bump python ([#280](https://github.com/j2h4u/enji-guard-cli/issues/280)) ([f68bdff](https://github.com/j2h4u/enji-guard-cli/commit/f68bdffcb3f5ec43a2db905b16a118a6d5fab2a1))
+* **deps:** update security dependencies ([#286](https://github.com/j2h4u/enji-guard-cli/issues/286)) ([fbfbdd0](https://github.com/j2h4u/enji-guard-cli/commit/fbfbdd01d7e345a7109ac19e04ffe5bb19923503))
+
 ## [3.4.5](https://github.com/j2h4u/enji-guard-cli/compare/v3.4.4...v3.4.5) (2026-08-28)
 
 
