@@ -44,6 +44,7 @@ FROM python:3.14.7-slim-trixie@sha256:51dafde81dbdb6ebde285137a295cf18a47ca95234
 
 RUN apt-get update \
     && apt-get upgrade --yes --no-install-recommends \
+    && python -m pip uninstall --yes pip \
     && rm -rf /var/lib/apt/lists/*
 
 ENV PYTHONUNBUFFERED=1 \
