@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.4.6](https://github.com/j2h4u/enji-guard-cli/compare/v3.4.5...v3.4.6) (2026-12-24)
+
+
+### Build
+
+* **deps:** bump python ([#280](https://github.com/j2h4u/enji-guard-cli/issues/280)) ([f68bdff](https://github.com/j2h4u/enji-guard-cli/commit/f68bdffcb3f5ec43a2db905b16a118a6d5fab2a1))
+* **deps:** bump the github-actions group across 1 directory with 10 updates ([afa138e](https://github.com/j2h4u/enji-guard-cli/commit/afa138e7a9a5645847e6400d897cc0e2be823b86))
+* **deps:** bump the python-minor-patch group across 1 directory with 10 updates ([#291](https://github.com/j2h4u/enji-guard-cli/issues/291)) ([40dc9d0](https://github.com/j2h4u/enji-guard-cli/commit/40dc9d0c91d2ef0d13b727e2bf98338e36e7b04b))
+* **deps:** update security dependencies ([#286](https://github.com/j2h4u/enji-guard-cli/issues/286)) ([fbfbdd0](https://github.com/j2h4u/enji-guard-cli/commit/fbfbdd01d7e345a7109ac19e04ffe5bb19923503))
+
+
+### Tests
+
+* move the action SHA pins to the versions the github-actions bump brings ([afa138e](https://github.com/j2h4u/enji-guard-cli/commit/afa138e7a9a5645847e6400d897cc0e2be823b86))
+
 ## [3.4.5](https://github.com/j2h4u/enji-guard-cli/compare/v3.4.4...v3.4.5) (2026-08-28)
 
 
