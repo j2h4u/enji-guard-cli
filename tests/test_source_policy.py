@@ -45,10 +45,10 @@ PRODUCT_SOURCE_ROOTS = (
     ROOT / "src" / "enji_guard_cli" / "delivery",
     ROOT / "src" / "enji_guard_cli" / "mcp_facade.py",
 )
-BUILD_PUSH_ACTION = "docker/build-push-action@53b7df96c91f9c12dcc8a07bcb9ccacbed38856a"
+BUILD_PUSH_ACTION = "docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc"
 SETUP_UV_ACTION = "astral-sh/setup-uv@"
 TRIVY_ACTION = "aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25"
-UPLOAD_ARTIFACT_ACTION = "actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a"
+UPLOAD_ARTIFACT_ACTION = "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9"
 PYTHON_UV_ACTION = ROOT / ".github" / "actions" / "setup-python-uv" / "action.yml"
 PYTHON_VERSION = "3.14"
 UV_VERSION = "0.11.33"
